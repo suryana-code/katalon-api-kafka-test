@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_API_Get_Post (Consumer)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>93ae3b28-d7f6-4433-b4a3-68f2608f37c6</testCaseGuid>
+</TestCaseEntity>
